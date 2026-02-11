@@ -1,0 +1,58 @@
+{
+  "name": "backend-dev",
+  "dockerComposeFile": ["../docker-compose.dev.yml"],
+  "service": "backend",
+  "workspaceFolder": "/workspace",
+  "forwardPorts": [8000],
+  "runServices": ["backend", "db"],
+  "overrideCommand": false,
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "prisma.prisma",
+        "usernamehw.errorlens",
+        "inferrinizzard.prettier-sql-vscode"
+      ],
+      "settings": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true,
+        "editor.tabSize": 2,
+        "editor.insertSpaces": true,
+        "editor.codeActionsOnSave": {
+          "source.fixAll": "explicit"
+        },
+        "eslint.validate": [
+          "javascript",
+          "javascriptreact",
+          "typescript",
+          "typescriptreact"
+        ],
+        "eslint.format": false,
+        "[json]": {
+          "editor.defaultFormatter": "esbenp.prettier-vscode",
+          "editor.formatOnSave": true
+        },
+        "[markdown]": {
+          "editor.defaultFormatter": "esbenp.prettier-vscode",
+          "editor.formatOnSave": true
+        },
+        "[sql]": {
+          "editor.defaultFormatter": "inferrinizzard.prettier-sql-vscode"
+        },
+        "Prettier-SQL.expressionWidth": 120,
+        "Prettier-SQL.keywordCase": "upper",
+        "Prettier-SQL.SQLFlavourOverride": "postgresql",
+        "errorLens.enabled": true,
+        "errorLens.enabledDiagnosticLevels": [
+          "error",
+          "warning",
+          "info",
+          "hint"
+        ]
+      }
+    }
+  }
+}
