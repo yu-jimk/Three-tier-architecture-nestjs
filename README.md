@@ -62,6 +62,20 @@ curl -X PATCH http://localhost:8000/todos/:id \
 ```
 
 ```bash
+# タイトル更新
+curl -X PATCH http://localhost:8000/todos/:id \
+	-H "Content-Type: application/json" \
+	-d '{"title":"新しいタイトル"}'
+```
+
+```bash
+# 完了・未完了更新
+curl -X PATCH http://localhost:8000/todos/:id \
+	-H "Content-Type: application/json" \
+	-d '{"completed":true}'
+```
+
+```bash
 # 削除
 curl -X DELETE http://localhost:8000/todos/:id
 ```
