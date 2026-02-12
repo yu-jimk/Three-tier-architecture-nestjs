@@ -31,7 +31,6 @@ docker compose -f docker-compose.dev.yml exec backend pnpm prisma generate
 4. シードデータ投入
 
 ```bash
-# コンテナ内で実行（開発イメージに go が入っている想定）
 docker compose -f docker-compose.dev.yml exec backend pnpm prisma db seed
 ```
 
